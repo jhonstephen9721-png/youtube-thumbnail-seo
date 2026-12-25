@@ -8,7 +8,8 @@ AI generation.
 - [x] SEO/upload packs (titles, description, tags, checklist)
 - [x] Subtitles (SRT/WebVTT) for accessibility
 - [x] Original maps drawn in code from coordinates
-- [ ] Chapter markers and pinned-comment generator
-- [ ] Loudness check (-14 LUFS) report for finished audio
+- [x] Chapter markers
+- [ ] Pinned-comment generator
+- [x] Loudness/level check for finished audio (peak/RMS, gain to target)
 - [ ] More languages for subtitle wrapping rules
 - [ ] Packaged release with example projects

@@ -16,6 +16,12 @@ uploads (history, finance, and story channels).
 | `scripts/seo_pack.py` | Upload pack: negative-hook titles, thumbnail text, description skeleton, tags, pinned comment, checklist |
 | `scripts/subtitles.py` | SRT / WebVTT subtitles from a plain-text script, for accessibility |
 | `scripts/original_map.py` | Original schematic maps drawn in code from coordinates you supply — no map tiles, no screenshots, no copied imagery |
+| `scripts/chapters.py` | YouTube chapter markers with validation (00:00 start, 3+ chapters, 10s minimum) |
+| `scripts/loudness.py` | Pre-upload WAV level check: peak/RMS in dBFS and gain to target, no network |
+
+![Thumbnail variant example](examples/sample-a-dark.png)
+
+![Original map example](examples/suez-map.png)
 
 ## Why this exists
 
@@ -47,6 +53,10 @@ python3 scripts/subtitles.py examples/script.txt --out examples/sample-subtitles
 
 # Original map from coordinates
 python3 scripts/original_map.py examples/suez-map.json --out examples/suez-map.png
+
+# Chapters and audio level check
+python3 scripts/chapters.py examples/chapters.txt
+python3 scripts/loudness.py narration.wav
 ```
 
 Categories: `finance`, `history`, `fable`, `education`, `default`.

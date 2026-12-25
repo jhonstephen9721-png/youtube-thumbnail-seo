@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+- Chapter marker generator with YouTube rule validation (`scripts/chapters.py`).
+- Pre-upload WAV loudness/level check (`scripts/loudness.py`).
+- README screenshots from generated examples; 10 tests total.
+
 ## 0.2.0
 - Original schematic map generator (`scripts/original_map.py`): maps drawn
   in code from creator-supplied coordinates — no tiles, no screenshots.
