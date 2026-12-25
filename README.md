@@ -5,7 +5,7 @@ want **original, accessible videos** without stock footage, copied maps, or
 paid AI generation. Everything runs on your own computer: no network calls,
 no tracking, no API keys. Python + Pillow only.
 
-Built and maintained by an independent creator and used for real video
+Built and maintained by Muhammad Anas Siddiq, an independent creator and used for real video
 uploads (history, finance, and story channels).
 
 ## Tools
