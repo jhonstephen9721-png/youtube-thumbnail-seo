@@ -1,53 +1,84 @@
-# YouTube Thumbnail + SEO Pack (Local)
+# YouTube Thumbnail + SEO Toolkit (Local-First)
 
-A small, local-first tool for independent YouTube creators. It generates:
+A free, local-first production toolkit for independent YouTube creators who
+want **original, accessible videos** without stock footage, copied maps, or
+paid AI generation. Everything runs on your own computer: no network calls,
+no tracking, no API keys. Python + Pillow only.
 
-- 3 A/B thumbnail variants at 1280x720 (PNG) for YouTube Test & Compare
-- A mobile-size preview sheet to check readability at phone size
-- A markdown SEO/upload pack: negative-hook title options, thumbnail text,
-  description skeleton, tags, pinned comment, and an upload checklist
+Built and maintained by an independent creator and used for real video
+uploads (history, finance, and story channels).
 
-No network calls. No AI image generation. No stock photos.
-Python standard library + Pillow only.
+## Tools
 
-## Why
+| Tool | What it does |
+|---|---|
+| `scripts/thumbnail.py` | 3 A/B thumbnail variants (1280x720 PNG) for YouTube Test & Compare, plus a mobile-size readability sheet |
+| `scripts/seo_pack.py` | Upload pack: negative-hook titles, thumbnail text, description skeleton, tags, pinned comment, checklist |
+| `scripts/subtitles.py` | SRT / WebVTT subtitles from a plain-text script, for accessibility |
+| `scripts/original_map.py` | Original schematic maps drawn in code from coordinates you supply — no map tiles, no screenshots, no copied imagery |
 
-Half of all channels sit at 2-10% impressions CTR; ~4-5% is average and
-8-10% is excellent. This tool is built on those honest benchmarks (see
-`references/ctr-research.md`) instead of hype: big readable text (3 words
-or fewer), one focal subject, high contrast, and a curiosity gap between
-title and thumbnail.
+## Why this exists
+
+Small creators face three traps: stock footage and copied maps create
+reused-content and copyright risk; AI generation costs money per video;
+and packaging advice online promises impossible numbers (there is no 70%
+CTR — half of all channels sit at 2-10% impressions CTR, ~4-5% is average,
+8-10% is excellent; see `references/ctr-research.md`).
+
+This toolkit takes the honest, original route: draw your own thumbnails
+and maps in code, write your own titles with a real curiosity gap, ship
+subtitles, and check everything at phone size before uploading.
 
 ## Quick start
 
 ```bash
 pip install -r requirements.txt
 
+# Thumbnails: 3 variants + mobile check
+python3 scripts/thumbnail.py --text "YOU'RE NOT RICH" --category fable \
+  --out examples --name sample
+
 # SEO / upload pack
 python3 scripts/seo_pack.py --topic "looks rich vs is rich" \
   --category fable --keyword "quiet wealth" --out examples/sample-seo-pack.md
 
-# Thumbnails (3 variants + mobile check)
-python3 scripts/thumbnail.py --text "YOU'RE NOT RICH" \
-  --category fable --out examples --name sample
+# Subtitles (SRT or WebVTT)
+python3 scripts/subtitles.py examples/script.txt --out examples/sample-subtitles.srt
+
+# Original map from coordinates
+python3 scripts/original_map.py examples/suez-map.json --out examples/suez-map.png
 ```
 
 Categories: `finance`, `history`, `fable`, `education`, `default`.
-An optional subject image can be passed with `--image path/to/subject.png`.
 
 ## Rules baked in
 
-- Thumbnail text: 3 words or fewer, one word per line, huge and bold
-- Text left, one focal subject right, bottom-right kept clear for the
-  YouTube timestamp overlay
-- Thumbnail text must not repeat the title
-- Titles lead with a negative hook and keep the keyword early
-- Every pack includes an upload checklist and a mobile readability check
+- Thumbnail text: 3 words or fewer, huge and bold, readable at ~160px wide
+- Thumbnail text must not repeat the title (curiosity gap)
+- Bottom-right corner kept clear for the YouTube timestamp overlay
+- Titles lead with a negative hook, keyword early, one honest promise
+- Maps are original artwork drawn from your coordinates, labelled not to scale
+- Subtitles wrap to readable lines with correct SRT/VTT timing
+
+## Examples
+
+Generated examples live in `examples/`: thumbnail variants, a mobile-check
+sheet, an SEO pack, subtitles, and an original Suez Canal route map.
+
+## Development
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+CI runs the test suite on Python 3.10, 3.11, and 3.12 for every push and
+pull request. See `CONTRIBUTING.md`, `docs/ROADMAP.md`, and `CHANGELOG.md`.
 
 ## Status
 
-Early-stage project, actively maintained by its author and used for real
-video uploads. Issues and pull requests are welcome.
+Early-stage and actively maintained. Issues and pull requests are welcome —
+especially from creators in low-bandwidth or low-budget settings who need
+local tools that work offline.
 
 ## License
 
