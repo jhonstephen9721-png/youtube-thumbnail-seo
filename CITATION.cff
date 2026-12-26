@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: youtube-thumbnail-seo
+message: If you use this toolkit, please cite it.
+type: software
+authors:
+  - name: Muhammad Anas Siddiq
+repository-code: https://github.com/jhonstephen9721-png/youtube-thumbnail-seo
+license: MIT
+version: 0.4.0

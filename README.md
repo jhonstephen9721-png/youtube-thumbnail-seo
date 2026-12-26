@@ -22,6 +22,8 @@ uploads (history, finance, and story channels).
 | `scripts/loudness.py` | Pre-upload WAV level check: peak/RMS in dBFS and gain to target, no network |
 | `scripts/pinned_comment.py` | Honest pinned-comment questions by niche (history/finance/story) — no engagement begging |
 
+![Demo: thumbnail variants and original map](docs/demo.gif)
+
 ![Thumbnail variant example](examples/sample-a-dark.png)
 
 ![Original map example](examples/suez-map.png)
@@ -96,3 +98,7 @@ local tools that work offline.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+If this saves you time on an upload, a star helps other small creators find it. Issues and pull requests are welcome — see the roadmap in `docs/ROADMAP.md`.
