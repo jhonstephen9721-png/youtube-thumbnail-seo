@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0
+- Subtitle wrapping by language (`--lang`, auto-detected by script):
+  Chinese/Japanese wrap by character at full-width width and never start
+  a line with closing punctuation; Urdu/Arabic/Persian, Hindi and Korean
+  get script-suited widths; `--width` overrides. Closes roadmap issue #2.
+- 17 tests total.
+
 ## 0.4.0
 - Pinned-comment generator (`scripts/pinned_comment.py`) — closes roadmap issue #1.
 - Issue and pull-request templates; README badges (CI, license, Python).

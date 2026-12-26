@@ -16,7 +16,7 @@ uploads (history, finance, and story channels).
 |---|---|
 | `scripts/thumbnail.py` | 3 A/B thumbnail variants (1280x720 PNG) for YouTube Test & Compare, plus a mobile-size readability sheet |
 | `scripts/seo_pack.py` | Upload pack: negative-hook titles, thumbnail text, description skeleton, tags, pinned comment, checklist |
-| `scripts/subtitles.py` | SRT / WebVTT subtitles from a plain-text script, for accessibility |
+| `scripts/subtitles.py` | SRT / WebVTT subtitles from a plain-text script, with per-language wrapping (English, Urdu/Arabic, Hindi, Korean, Chinese, Japanese and more; auto-detected) |
 | `scripts/original_map.py` | Original schematic maps drawn in code from coordinates you supply — no map tiles, no screenshots, no copied imagery |
 | `scripts/chapters.py` | YouTube chapter markers with validation (00:00 start, 3+ chapters, 10s minimum) |
 | `scripts/loudness.py` | Pre-upload WAV level check: peak/RMS in dBFS and gain to target, no network |
@@ -55,6 +55,7 @@ python3 scripts/seo_pack.py --topic "looks rich vs is rich" \
 
 # Subtitles (SRT or WebVTT)
 python3 scripts/subtitles.py examples/script.txt --out examples/sample-subtitles.srt
+python3 scripts/subtitles.py examples/script.txt --lang ur   # or zh / ja / hi / ko …
 
 # Original map from coordinates
 python3 scripts/original_map.py examples/suez-map.json --out examples/suez-map.png

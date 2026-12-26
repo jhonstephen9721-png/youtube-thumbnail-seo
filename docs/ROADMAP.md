@@ -11,5 +11,5 @@ AI generation.
 - [x] Chapter markers
 - [x] Pinned-comment generator
 - [x] Loudness/level check for finished audio (peak/RMS, gain to target)
-- [ ] More languages for subtitle wrapping rules
+- [x] More languages for subtitle wrapping rules
 - [ ] Packaged release with example projects
