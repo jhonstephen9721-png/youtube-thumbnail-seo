@@ -9,7 +9,7 @@ AI generation.
 - [x] Subtitles (SRT/WebVTT) for accessibility
 - [x] Original maps drawn in code from coordinates
 - [x] Chapter markers
-- [ ] Pinned-comment generator
+- [x] Pinned-comment generator
 - [x] Loudness/level check for finished audio (peak/RMS, gain to target)
 - [ ] More languages for subtitle wrapping rules
 - [ ] Packaged release with example projects

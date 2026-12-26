@@ -1,5 +1,7 @@
 # YouTube Thumbnail + SEO Toolkit (Local-First)
 
+[![Tests](https://github.com/jhonstephen9721-png/youtube-thumbnail-seo/actions/workflows/tests.yml/badge.svg)](https://github.com/jhonstephen9721-png/youtube-thumbnail-seo/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+
 A free, local-first production toolkit for independent YouTube creators who
 want **original, accessible videos** without stock footage, copied maps, or
 paid AI generation. Everything runs on your own computer: no network calls,
@@ -18,6 +20,7 @@ uploads (history, finance, and story channels).
 | `scripts/original_map.py` | Original schematic maps drawn in code from coordinates you supply — no map tiles, no screenshots, no copied imagery |
 | `scripts/chapters.py` | YouTube chapter markers with validation (00:00 start, 3+ chapters, 10s minimum) |
 | `scripts/loudness.py` | Pre-upload WAV level check: peak/RMS in dBFS and gain to target, no network |
+| `scripts/pinned_comment.py` | Honest pinned-comment questions by niche (history/finance/story) — no engagement begging |
 
 ![Thumbnail variant example](examples/sample-a-dark.png)
 

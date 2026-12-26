@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0
+- Pinned-comment generator (`scripts/pinned_comment.py`) — closes roadmap issue #1.
+- Issue and pull-request templates; README badges (CI, license, Python).
+- 13 tests total.
+
 ## 0.3.0
 - Chapter marker generator with YouTube rule validation (`scripts/chapters.py`).
 - Pre-upload WAV loudness/level check (`scripts/loudness.py`).
