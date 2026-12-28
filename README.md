@@ -81,6 +81,14 @@ Categories: `finance`, `history`, `fable`, `education`, `default`.
 Generated examples live in `examples/`: thumbnail variants, a mobile-check
 sheet, an SEO pack, subtitles, and an original Suez Canal route map.
 
+Three complete example projects — finance, history and fable, each with
+script, chapters, subtitles, SEO pack, pinned comment and 3 thumbnail
+variants — live in `examples/projects/`. Regenerate them all with:
+
+```bash
+python3 scripts/build_examples.py
+```
+
 ## Development
 
 ```bash

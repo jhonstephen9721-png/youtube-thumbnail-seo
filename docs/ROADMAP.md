@@ -12,4 +12,4 @@ AI generation.
 - [x] Pinned-comment generator
 - [x] Loudness/level check for finished audio (peak/RMS, gain to target)
 - [x] More languages for subtitle wrapping rules
-- [ ] Packaged release with example projects
+- [x] Packaged release with example projects
