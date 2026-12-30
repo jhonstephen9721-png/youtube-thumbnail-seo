@@ -13,3 +13,4 @@ AI generation.
 - [x] Loudness/level check for finished audio (peak/RMS, gain to target)
 - [x] More languages for subtitle wrapping rules
 - [x] Packaged release with example projects
+- [x] Pre-upload video QC (loudness, true peak, silent gaps)

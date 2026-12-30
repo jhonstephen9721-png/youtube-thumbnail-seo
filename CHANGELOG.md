@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0
+- Pre-upload video QC (`scripts/video_qc.py`, needs ffmpeg): duration,
+  resolution, codecs, integrated loudness (LUFS), true peak and
+  near-silent gaps, with pass/warn/fail and `--json` output. Built after
+  a real QC pass caught a +0.2 dB peak (clipping risk) in a finished
+  video before upload.
+- 24 tests total.
+
 ## 0.6.0
 - Three complete example projects under `examples/projects/` (finance,
   history, fable): script, chapters, subtitles, SEO pack, pinned comment

@@ -21,6 +21,7 @@ uploads (history, finance, and story channels).
 | `scripts/chapters.py` | YouTube chapter markers with validation (00:00 start, 3+ chapters, 10s minimum) |
 | `scripts/loudness.py` | Pre-upload WAV level check: peak/RMS in dBFS and gain to target, no network |
 | `scripts/pinned_comment.py` | Honest pinned-comment questions by niche (history/finance/story) — no engagement begging |
+| `scripts/video_qc.py` | Pre-upload QC for a finished video (needs ffmpeg): duration, resolution, loudness LUFS, true peak, silent gaps — pass/warn/fail, `--json` for scripts |
 
 ![Demo: thumbnail variants and original map](docs/demo.gif)
 
@@ -63,6 +64,7 @@ python3 scripts/original_map.py examples/suez-map.json --out examples/suez-map.p
 # Chapters and audio level check
 python3 scripts/chapters.py examples/chapters.txt
 python3 scripts/loudness.py narration.wav
+python3 scripts/video_qc.py finished-video.mp4   # QC before upload
 ```
 
 Categories: `finance`, `history`, `fable`, `education`, `default`.
